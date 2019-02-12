@@ -17,3 +17,15 @@ This week we introduce two more goals
 * Documentation, we kick off the start of the documenting process, as it is important to define the domain of the problem without tackling the code itself.
 
 This will be parallel to our formation in the techs involved. We will start looking at other projects made in SOLID like @pheyvaer chess: https://github.com/pheyvaer/solid-chess, displayed in 6th's February Solid World
+
+
+## 12th February week
+### Members who has been present:
+ - All
+
+### Content
+We started a discussion about the application modules (login, chat, contacts...) with a brainstorm. 
+
+On the one hand, we decided that when the application starts, the init frame will be a login where the users introduce their PODs to identify themselves. Also we discussed about the different application funcionalities(start a chat, add contacts, list their contacts list...).
+
+On the other hand, we decided to use an agile method (SCRUM) using Project from github funcionalities as backlog. We decided to start coding the login and implementing the funcionalities of list, add and remove contacts from user's contact list.  Finally, we will improve the documentation and improve our Angular knowledge.
