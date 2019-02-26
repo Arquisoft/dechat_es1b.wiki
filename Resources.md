@@ -18,3 +18,8 @@ Repositorio de LDFlex: https://github.com/solid/query-ldflex
 JQuery será lo más cómodo que podamos usar para manejar el árbol DOM sin complicarnos la vida con motores de plantillas.
 
 El mejor sitio al que recurrir es la [API de Jquery](https://api.jquery.com/)
+
+## Linked Data Notifications
+Para poder utilizar las notificaciones hemos buscado la informacion relativa a este campo en la especificación de SOLID,
+esta nos redirige a la especificación de W3C: [Linked Data Notifications](https://www.w3.org/TR/ldn/)
+En la página encontraremos además algunos ejemplos que nos podrán ser útiles en el futuro.
