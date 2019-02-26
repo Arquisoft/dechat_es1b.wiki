@@ -1,5 +1,5 @@
 # 02/26/2019
-## Local database use proposal
+## Local database use proposal ( **REJECTED** )
 ### Introduction
 The idea is propose the use of a local database to keep and send messages explaining their advantages and disadvantages.
 ### Idea 
@@ -22,3 +22,8 @@ SOLID isolation, the most difficult part, maybe, of the chat.
 2. Delegation of the storage releasing to the handlers.
 3. Running slowdown.
 4. Difficulties to include the database with the programming language.
+## REJECTION REASONS
+Some important reasons to discard it:
+* Writing twice will be a running problem.
+* Inconsistencies using the same account in different computers caused by the database.
+* Troubles caused by "downloading" any user their own database.
