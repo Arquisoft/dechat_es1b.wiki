@@ -14,6 +14,8 @@ console.log(await solid.data[user].friends) //Amigos
 Podemos probar expresiones LDFlex aquí: [Extraer nombre de un POD](https://solid.github.io/ldflex-playground/#%5B'https%3A%2F%2Fpodes1b.solid.community%2Fprofile%2Fcard%23me'%5D.name)
 Repositorio de LDFlex: https://github.com/solid/query-ldflex
 
+Lista de consultas posibles: [Aquí](https://github.com/solid/query-ldflex/blob/master/src/context.json)
+
 ## JQuery
 JQuery será lo más cómodo que podamos usar para manejar el árbol DOM sin complicarnos la vida con motores de plantillas.
 
