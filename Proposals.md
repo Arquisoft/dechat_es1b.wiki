@@ -32,7 +32,7 @@ Some important reasons to discard it:
 ## Save chats using JSON
 ### Introduction
 Save chat with user with this format:
-`{
+{
   "idChat": "1",
   "webid_sender": "martinlacorrona.solid.community",
   "webid_reciever": "javierardura.solid.community",
@@ -50,4 +50,4 @@ Save chat with user with this format:
       "message": "Yo estoy bien, gracias por preguntar."
     },
   ]
-}`
+}
