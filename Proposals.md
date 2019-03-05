@@ -30,12 +30,15 @@ Some important reasons to discard it:
 
 # 03/05/2019
 ## Save chats using JSON
-### Introduction
-Save chat with user with this format:
-{
-  "idChat": "1",
+### Example
+Save chat with user with this format.
+
+In **martinlacorrona.solid.community/private/javierardura.solid.community/chat.js**:
+```
+ {
   "webid_sender": "martinlacorrona.solid.community",
   "webid_reciever": "javierardura.solid.community",
+  "lastupdate": "2019-03-04T18:26:50.511Z",
   "messages": [
     {
       "date": "2019-03-04T18:25:43.511Z",
@@ -46,8 +49,37 @@ Save chat with user with this format:
       "message": "Que tal?"
     },
     {
-      "date": "2019-03-04T18:26:30.511Z",
+      "date": "2019-03-04T18:27:30.511Z",
       "message": "Yo estoy bien, gracias por preguntar."
-    },
+    }
   ]
 }
+```
+
+In **javierardura.solid.community/private/martinlacorrona.solid.community/chat.js**:
+```
+{
+  "webid_sender": "javierardura.solid.community",
+  "webid_reciever": "martinlacorrona.solid.community",
+  "lastupdate": "2019-03-04T18:26:50.511Z",
+  "messages": [
+    {
+      "date": "2019-03-04T18:26:44.511Z",
+      "message": "Bien"
+    },
+    {
+      "date": "2019-03-04T18:26:50.511Z",
+      "message": "Y tu?"
+    }
+  ]
+}
+```
+
+When javierardura or martinlacorrona **open the chat**, the content should be:
+```
+[2019-03-04 18:25:43] Martin: Hola javi
+[2019-03-04 18:25:45] Martin: Que tal?
+[2019-03-04 18:26:44] Javier: Bien
+[2019-03-04 18:26:50] Javier: Y tu?
+[2019-03-04 18:27:30] Martin: Yo estoy bien, gracias por preguntar.
+```
