@@ -27,3 +27,27 @@ Some important reasons to discard it:
 * Writing twice will be a running problem.
 * Inconsistencies using the same account in different computers caused by the database.
 * Troubles caused by "downloading" any user their own database.
+
+# 03/05/2019
+## Save chats using JSON
+### Introduction
+Save chat with user with this format:
+`{
+  "idChat": "1",
+  "webid_sender": "martinlacorrona.solid.community",
+  "webid_reciever": "javierardura.solid.community",
+  "messages": [
+    {
+      "date": "2019-03-04T18:25:43.511Z",
+      "message": "Hola javi"
+    },
+    {
+      "date": "2019-03-04T18:25:45.511Z",
+      "message": "Que tal?"
+    },
+    {
+      "date": "2019-03-04T18:26:30.511Z",
+      "message": "Yo estoy bien, gracias por preguntar."
+    },
+  ]
+}`
