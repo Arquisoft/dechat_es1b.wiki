@@ -33,7 +33,7 @@ Some important reasons to discard it:
 ### Example
 Save chat with user with this format.
 
-In **martinlacorrona.solid.community/private/javierardura.solid.community/chat.js**:
+In **martinlacorrona.solid.community/private/javierardura.solid.community/chat.json**:
 ```
  {
   "webid_sender": "martinlacorrona.solid.community",
@@ -56,7 +56,7 @@ In **martinlacorrona.solid.community/private/javierardura.solid.community/chat.j
 }
 ```
 
-In **javierardura.solid.community/private/martinlacorrona.solid.community/chat.js**:
+In **javierardura.solid.community/private/martinlacorrona.solid.community/chat.json**:
 ```
 {
   "webid_sender": "javierardura.solid.community",
