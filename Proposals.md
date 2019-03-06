@@ -29,7 +29,7 @@ Some important reasons to discard it:
 * Troubles caused by "downloading" any user their own database.
 
 # 03/05/2019
-## Save chats using JSON
+## Save chats using JSON (Accepted)
 ### Example
 Save chat with user with this format.
 
