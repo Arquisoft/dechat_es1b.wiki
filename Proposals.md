@@ -85,3 +85,17 @@ When javierardura or martinlacorrona **open the chat**, the content should be:
 ```
 ![](https://user-images.githubusercontent.com/9017738/53802869-3b31f800-3f43-11e9-8d96-814c434b790d.png)
 Design patern: **Facade**
+
+# 03/18/2019
+
+## Group chat agreement
+No longer, we have to allow users to chat in group so I think start thinking how to do that will be a good praxis.
+### Individual
+Now, we are saving chats in our folder dechat named as our partner pod name with extension (inrupt, solid). In a group it couln´t be possible.
+### My idea
+I'm gonna try to explaint it with an example, let's imagine our team wants a group **ES1B**:
+* The first idea will be create the folder with name ES1B, but for example our friend Marcos has another group with the same name, not a good idea at all, two folders with the same name and distinct content. 
+* The second idea will be name the folder as the group name (ES1B) adding at the end a time code refering the creation date. In this case it's so difficult having the same person two groups with the same name created in the same milli, but not impossible at all.
+* The thrid, and to me the best, create the folder name with the group name, the date of creation and the name of the creator of the group. It's 99'99999999% impossible that the same person creates with the same account the same group with the same name in two different computers/cells. So the name will be **ES1B1552935126920samuelcifuentes.solid**
+
+We could store in this folder a json file with all the chat members to access it easier and looking for send the messages in the easiest way.
